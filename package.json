@@ -5,9 +5,16 @@
   "scripts": {
     "fetch-openapi": "node scripts/fetch-openapi.js",
     "gen-types": "npx openapi-typescript api-inspection/openapi.json --output src/lib/schemas/psylog-openapi.d.ts",
-    "inspect": "npm run fetch-openapi && npm run gen-types"
+    "inspect": "npm run fetch-openapi && npm run gen-types",
+    "build": "echo \"No front-end build configured. Add your app build step.\"",
+    "test": "echo \"no tests configured\""
+  },
+  "dependencies": {
+    "zod": "^4.25.0",
+    "@tanstack/react-query": "^5.0.0"
   },
   "devDependencies": {
-    "openapi-typescript": "^12.0.0"
+    "openapi-typescript": "^12.0.0",
+    "typescript": "^5.1.6"
   }
 }

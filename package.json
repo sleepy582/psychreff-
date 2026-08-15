@@ -1,0 +1,13 @@
+{
+  "name": "psychreff-psylog-inspection",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "fetch-openapi": "node scripts/fetch-openapi.js",
+    "gen-types": "npx openapi-typescript api-inspection/openapi.json --output src/lib/schemas/psylog-openapi.d.ts",
+    "inspect": "npm run fetch-openapi && npm run gen-types"
+  },
+  "devDependencies": {
+    "openapi-typescript": "^12.0.0"
+  }
+}

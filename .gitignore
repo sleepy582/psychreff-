@@ -1,0 +1,6 @@
+# Ignore node_modules and generated files
+node_modules/
+dist/
+api-inspection/openapi.json
+api-inspection/samples/
+src/lib/schemas/psylog-openapi.d.ts
